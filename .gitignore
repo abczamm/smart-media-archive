@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+streamlit_test.*.log
+credentials/*.json
+generated_drive_assets/
